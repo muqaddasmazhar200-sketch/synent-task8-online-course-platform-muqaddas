@@ -5,6 +5,16 @@ pace, and admins can manage all course content.
 
 Built as an internship project with the MERN stack.
 
+## Project Highlights
+
+- Full-stack MERN application with separate frontend and backend.
+- Secure authentication with email verification.
+- Role-based access for users and administrators.
+- Complete course enrollment and learning workflow.
+- Secure payment confirmation with a test payment gateway.
+- Admin dashboard for managing courses, modules, lessons and users.
+- Responsive interface for a smooth learning experience.
+
 ## Features
 
 **Authentication**
